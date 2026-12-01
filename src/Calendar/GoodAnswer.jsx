@@ -11,8 +11,8 @@ function GoodAnswer(){
         <>
             <p>YAY</p>
             <video className={"goodVideo"} autoPlay loop muted>
-                <source src="/src/assets/pedro.mp4" type="video/mp4"/>
-                <source src="/src/assets/pedro.ogg" type="video/ogg"/>
+                <source src="../assets/pedro.mp4" type="video/mp4"/>
+                <source src="../assets/pedro.ogg" type="video/ogg"/>
             </video>
 
 

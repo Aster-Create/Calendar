@@ -8,7 +8,7 @@ function BadAnswer({box}){
     return(
         <>
             <p>Nope</p>
-            <img className={"badImg"} src={"src/assets/sadRacoon.png"} alt={'No broooooo'}></img>
+            <img className={"badImg"} src={"../assets/sadRacoon.png"} alt={'No broooooo'}></img>
             <p className={"ansText"}>Réponse : {TodayProblem.answer}</p>
             <p className={"ansText"}>Explication : {TodayProblem.explanation}</p>
         </>
