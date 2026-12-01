@@ -1,5 +1,7 @@
 import {useEffect} from "react";
 import confetti from "canvas-confetti";
+import pedroMP4 from "../assets/pedro.mp4"
+import pedroOGG from "../assets/pedro.ogg"
 
 function GoodAnswer(){
     useEffect(() => {
@@ -11,8 +13,8 @@ function GoodAnswer(){
         <>
             <p>YAY</p>
             <video className={"goodVideo"} autoPlay loop muted>
-                <source src="../assets/pedro.mp4" type="video/mp4"/>
-                <source src="../assets/pedro.ogg" type="video/ogg"/>
+                <source src={pedroMP4} type="video/mp4"/>
+                <source src={pedroOGG} type="video/ogg"/>
             </video>
 
 

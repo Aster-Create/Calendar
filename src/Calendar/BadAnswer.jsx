@@ -1,4 +1,5 @@
 import probData from "./problems.json";
+import sadPedro from "../assets/sadRacoon.png"
 
 function BadAnswer({box}){
     const TodayProblem = probData.problems.find((p) => p.id === box);
@@ -8,7 +9,7 @@ function BadAnswer({box}){
     return(
         <>
             <p>Nope</p>
-            <img className={"badImg"} src={"../assets/sadRacoon.png"} alt={'No broooooo'}></img>
+            <img className={"badImg"} src={sadPedro} alt={'No broooooo'}></img>
             <p className={"ansText"}>Réponse : {TodayProblem.answer}</p>
             <p className={"ansText"}>Explication : {TodayProblem.explanation}</p>
         </>
