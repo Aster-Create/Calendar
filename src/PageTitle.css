@@ -8,28 +8,28 @@ h2{
 
 .leftTitleImg{
     transform: rotate(-90deg);
-    width: clamp(60px, 20%, 100px);
-    margin-left: 10px;
+    width: clamp(50px, 20%, 100px);
+    padding-left: 10px;
 }
 
 .rightTitleImg{
     transform: rotate(90deg);
-    width: clamp(60px, 20%, 100px);
-    margin-right: 10px;
+    width: clamp(50px, 20%, 100px);
+    padding-right: 10px;
 }
 
 .PageTitle{
     display: flex;
     flex-direction: row;
-    gap: 10px;
     justify-content: center;
     margin-top: 20px;
     background-color: var(--social-bg);
+    overflow-wrap: break-word;
 }
 
 .PageTitleText{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 10px 0;
+    padding: 10px;
 }

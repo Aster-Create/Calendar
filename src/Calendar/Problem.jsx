@@ -27,7 +27,7 @@ function Problem({ box, onValidate }) {
                     onChange={(e) => setInput(e.target.value)}
                     autoFocus
                 />
-                <p>Attention, entrer uniquement des nombres, et les virgules s'écrivent avec '.'</p>
+                <p className={"questionText"}>Attention, entrer uniquement des nombres, et les virgules s'écrivent avec '.'</p>
                 <button className="buttonAnswer" type="submit">Valider</button>
             </form>
         </section>
