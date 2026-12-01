@@ -1,0 +1,46 @@
+.ProblemInput{
+    width: 50vw;
+    height: 2rem;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1rem;
+    background-color: var(--accent);
+    border-radius: 2px;
+    border: 2px var(--accent-border) solid;
+}
+
+.ProblemQuestion{
+    margin-top: 8vw;
+}
+
+p{
+    font-size: 1rem;
+    color: white;
+}
+
+.buttonAnswer{
+    width: 25%;
+    height: 4vw;
+    background-color: var(--accent-border);
+    margin-top: 20px;
+}
+
+.questionText{
+    margin: 5vw 10vw;
+ }
+
+.goodVideo{
+    display: flex;
+    margin: 5% 25%;
+}
+
+.badImg{
+    display: flex;
+    width: clamp(150px, 45%, 350px);
+    align-self: center;
+    margin: 20px 0;
+}
+
+.ansText{
+    margin: 1vw 10vw;
+}

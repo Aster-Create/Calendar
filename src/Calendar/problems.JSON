@@ -1,0 +1,16 @@
+{
+  "problems":[
+    {
+      "id": 0,
+      "question": "This is a test question MODIFIE.",
+      "answer": "0",
+      "explanation": "The answer is test."
+    },
+    {
+      "id": 1,
+      "question": "Un employé de la Bullac passe 35 heures par semaine au travail pour 5 jours. Chaque jour, il consacre environ 20% de son temps de travail aux travaux d'équipement ou de réparations. Combient d'heures par jour consacre cet empoyé à ces travaux ? Il est demandé le nombre d'heures sans convertir la partie décimale en minutes, par exemple '3.7' au lieu de 3 heures et 42 minutes.",
+      "answer": "1.4",
+      "explanation": "Cet employé travaille 35 heures par semaine soit 35/5 = 7 heures par jour. Chaque jour, il consacre 20% (20/100) de ce temps soit : 7 x 20/100 = (7 x 20) / 100 = 1.4 ."
+    }
+  ]
+}

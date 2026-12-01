@@ -1,0 +1,16 @@
+.startButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 60vw;
+    height: 60vw;
+    padding: 0;
+    border-radius: 10px;
+    background-color: var(--accent);
+}
+
+.buttonPart{
+    justify-items: center;
+}
+

@@ -1,0 +1,30 @@
+:root{
+    --h2: 1.5rem;
+}
+
+h2{
+    font-size: var(--h2);
+}
+
+.leftTitleImg{
+    transform: rotate(-90deg);
+    width: clamp(30px, 10%, 70px);
+}
+
+.rightTitleImg{
+    transform: rotate(90deg);
+    width: clamp(30px, 10%, 70px);
+}
+
+.PageTitle{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.PageTitleText{
+    display: flex;
+    flex-direction: column;
+}
