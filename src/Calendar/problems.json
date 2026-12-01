@@ -11,6 +11,144 @@
       "question": "Un employé de la Bulac passe 35 heures par semaine au travail pour 5 jours. Chaque jour, il consacre environ 20% de son temps de travail aux travaux d'équipement ou de réparations. Combient d'heures par jour consacre cet empoyé à ces travaux ? Il est demandé le nombre d'heures sans convertir la partie décimale en minutes, par exemple '3.7' au lieu de 3 heures et 42 minutes.",
       "answer": "1.4",
       "explanation": "Cet employé travaille 35 heures par semaine soit 35/5 = 7 heures par jour. Chaque jour, il consacre 20% (20/100) de ce temps soit : 7 x 20/100 = (7 x 20) / 100 = 1.4 ."
+    },
+    {
+      "id": 2,
+      "question": "La BNF commande 240 ouvrages. Parmi eux, 35 % sont des romans, 25 % des documentaires et le reste des bandes dessinées.\nCombien de bandes dessinées la bibliothèque a-t-elle commandées ?",
+      "answer": "96",
+      "explanation": "Il y a 35% de romans et 25% de documentation, le reste sont des bandes dessinées donc 100 - (35 + 25) = 40%. En multipliant la proportion de bandes dessinées par le total d'ouvrages, nous obtenons 240 x (40/100) = 240 * 0.4 = 96 bandes dessinées."
+    },
+    {
+      "id": 3,
+      "question": "La bibliothèque de Valenciennes achète 48 livres au prix unitaire de 18,50 €. Le fournisseur accorde une remise de 10 % sur le montant total.\nQuel est le montant final de la commande, en euros ? (Ne pas mettre le symbole €, arrondir au centième près, 859,2 devient 859,20)",
+      "answer": "799.20",
+      "explanation": "Les 48 livres coûtent au total 48 x 18.50 = 888 euros. 10% de remise correspond à 888 x (10/100) = 888 x 0.1 = 88.8. Le prix final de la commande est donc de 888 - 88.8 = 799.2 euros."
+    },
+    {
+      "id": 4,
+      "question": "Une livraison contient 15 cartons de 24 livres chacun. Lors du contrôle, 17 livres sont signalés comme abîmés.\nCombien de livres sont réceptionnés en bon état ?",
+      "answer": "343",
+      "explanation": "Nous avons 15 cartons de 24 livres ce qui nous donne 15 x 24 = 360 livres au total. 17 livres ont été abîmés donc il y a 360 - 17 = 343 livres en bon état."
+    },
+    {
+      "id": 5,
+      "question": "Lilas doit ranger 375 livres sur 15 étagères en répartissant équitablement les ouvrages.\nCombien de livres doit-elle placer sur chaque étagère ?",
+      "answer": "25",
+      "explanation": "Pour partager équitablement, ont divise le nombre de livres par le nombre d'étagères soit 375 / 15 = 25. Ici, le résultat est entier donc il n'y a pas de reste. S'il y avait eu un reste, on ne peut ranger équitablement que la partie entière du résultat, si nous avions eu 25.2, nous aurions pu ranger que 25 livres (on ne peut pas faire des morceaux de livres haha)"
+    },
+    {
+      "id": 6,
+      "question": "Une bibliothèque municipale possède 1 250 documents. Lors d'un inventaire, 25 documents sont déclarés manquants.\nQuel est le pourcentage de documents manquants par rapport au fonds total ? ne pas mettre le symbole %)",
+      "answer": "2",
+      "explanation": "On calcule une proportion, donc on divise les documents manquants par le total de documents : 25/1250 = 0.02 pour mettre en %, on multiplie par 100 donc 0.02 x 100 = 2%"
+    },
+    {
+      "id": 7,
+      "question": "Une réserve contient 860 fournitures. Au cours du mois, 275 fournitures sont distribuées aux différents services, puis 120 nouvelles fournitures sont réceptionnées.\nCombien de fournitures reste-t-il en stock ?",
+      "answer": "705",
+      "explanation": "Le stock après distribution est de 860 - 275 = 585. Après la réception de nouvelles fournitures, on atteint un total de 585 + 120 = 705"
+    },
+    {
+      "id": 8,
+      "question": "Une bibliothèque utilise en moyenne 18 rouleaux de papier par semaine. Elle souhaite disposer d'un stock suffisant pour 8 semaines.Elle possède déjà 53 rouleaux.\nCombien de rouleaux doit-elle commander ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "Une bibliothèque reçoit 540 livres à répartir entre trois sections. La section jeunesse reçoit 40 % des livres, la section adulte 35 % et la section documentaire reçoit le reste.\nCombien de livres reçoit la section documentaire ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "Un carton mesure 40 cm de longueur, 30 cm de largeur et 25 cm de hauteur.\nQuel est son volume en litres ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "Une livraison comporte 32 cartons pesant chacun 12,5 kg.\nQuel est le poids total de la livraison en kilogrammes ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "Une bibliothèque dispose d'un budget annuel de 12 500 €. Elle dépense 3 850 € pour les livres, 2 475 € pour les périodiques et 1 925 € pour les fournitures.\nCombien lui reste-t-il de budget ? (Ne pas mettre le symbole €)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "Le budget consacré aux acquisitions était de 8 000 € l'année dernière. Il augmente de 7,5 % cette année.\nQuel est le nouveau budget en euros ? (Ne pas mettre le symbole €)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "Un équipement coûte initialement 245 €. Le fournisseur propose une réduction de 12 %.\nQuel est le prix après réduction, en euros ? (Ne pas mettre le symbole €)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "Une bibliothèque achète 25 ouvrages pour un montant total de 437,50 €.\nQuel est le prix moyen d'un ouvrage ? (Ne pas mettre le symbole €)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "Une commande de fournitures coûte 320 € hors taxes. Le taux de TVA applicable est de 20 %.\nQuel est le prix toutes taxes comprises ? (Ne pas mettre le symbole €)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "Un magasinier commence sa journée à 8 h 15 et termine à 16 h 45. Il prend une pause déjeuner de 45 minutes non comprise dans son temps de travail.\nCombien d'heures travaille-t-il effectivement ? (Entrer la valeur sous forme décimale comme 3.7 au lieu de 3 heures et 42 minutes)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "Un agent range 84 livres en 1 heure et 12 minutes.\nCombien de livres range-t-il en moyenne par heure, au même rythme ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "La Bulac accueille 1 450 visiteurs en une semaine. Le samedi représente 18 % de la fréquentation hebdomadaire.\nCombien de visiteurs sont venus le samedi ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "La bibliothèque de Rouffiac-des-Corbières enregistre les fréquentations suivantes sur cinq jours : 125, 148, 137, 160 et 180 visiteurs.\nQuelle est la fréquentation quotidienne moyenne ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "Quatre agents doivent traiter 720 documents en une journée. Ils travaillent à la même cadence et se répartissent équitablement le travail.\nCombien de documents chaque agent doit-il traiter ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "Une salle de bibliothèque mesure 12 mètres de longueur et 8,5 mètres de largeur.\nQuelle est sa superficie en mètres carrés ? (Ne pas mettre l'unité)",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "Bon anniv mais sorry t'en as un quand même c'est cadeau. Un rayonnage mesure 90 cm de largeur. Une salle dispose de 13,5 mètres de longueur disponible pour installer ces rayonnages côte à côte. \nCombien de rayonnages peut-on installer au maximum ?",
+      "answer": "",
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "Un magasinier doit transporter 1,8 tonne de documents. Son chariot peut supporter une charge maximale de 150 kg.\nCombien de voyages minimum devra-t-il effectuer pour transporter tous les documents ?",
+      "answer": "",
+      "explanation": ""
     }
   ]
 }
