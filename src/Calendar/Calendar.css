@@ -20,7 +20,7 @@ p{
 
 .buttonAnswer{
     width: 25%;
-    height: 4vw;
+    height: clamp(30px, 4vw, 70px);
     background-color: var(--accent-border);
     margin-top: 20px;
 }

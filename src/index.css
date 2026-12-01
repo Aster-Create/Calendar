@@ -34,13 +34,13 @@
   :root {
     --text: #979e95;
     --text-h: #f3f4f6;
-    --bg: #222b20;
+    --bg: #2b3c25;
     --border: #313a2e;
     --code-bg: #21281f;
     --accent: #345727;
     --accent-bg: rgb(148 252 132 / 0.15);
     --accent-border: rgb(56 151 56 / 0.5);
-    --social-bg: rgb(47 58 48 / 0.5);
+    --social-bg: rgb(30 39 31 / 0.5);
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
   }
