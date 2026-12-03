@@ -25,7 +25,7 @@
       "explanation": "Les 48 livres coûtent au total 48 x 18.50 = 888 euros. 10% de remise correspond à 888 x (10/100) = 888 x 0.1 = 88.8. Le prix final de la commande est donc de 888 - 88.8 = 799.2 euros."
     },
     {
-      "id": 4,
+      "id": 6,
       "question": "Une livraison contient 15 cartons de 24 livres chacun. Lors du contrôle, 17 livres sont signalés comme abîmés.\nCombien de livres sont réceptionnés en bon état ?",
       "answer": "343",
       "explanation": "Nous avons 15 cartons de 24 livres ce qui nous donne 15 x 24 = 360 livres au total. 17 livres ont été abîmés donc il y a 360 - 17 = 343 livres en bon état."
@@ -37,7 +37,7 @@
       "explanation": "Pour partager équitablement, ont divise le nombre de livres par le nombre d'étagères soit 375 / 15 = 25. Ici, le résultat est entier donc il n'y a pas de reste. S'il y avait eu un reste, on ne peut ranger équitablement que la partie entière du résultat, si nous avions eu 25.2, nous aurions pu ranger que 25 livres (on ne peut pas faire des morceaux de livres haha)"
     },
     {
-      "id": 6,
+      "id": 4,
       "question": "Une bibliothèque municipale possède 1 250 documents. Lors d'un inventaire, 25 documents sont déclarés manquants.\nQuel est le pourcentage de documents manquants par rapport au fonds total ? ne pas mettre le symbole %)",
       "answer": "2",
       "explanation": "On calcule une proportion, donc on divise les documents manquants par le total de documents : 25/1250 = 0.02 pour mettre en %, on multiplie par 100 donc 0.02 x 100 = 2%"
