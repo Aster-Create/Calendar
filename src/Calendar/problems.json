@@ -26,15 +26,15 @@
     },
     {
       "id": 6,
-      "question": "Une livraison contient 15 cartons de 24 livres chacun. Lors du contrôle, 17 livres sont signalés comme abîmés.\nCombien de livres sont réceptionnés en bon état ?",
-      "answer": "343",
-      "explanation": "Nous avons 15 cartons de 24 livres ce qui nous donne 15 x 24 = 360 livres au total. 17 livres ont été abîmés donc il y a 360 - 17 = 343 livres en bon état."
+      "question": "Une bibliothèque possède 8 450 ouvrages. Lors d'un inventaire, les agents constatent que 3,2 % des ouvrages sont introuvables. Parmi les ouvrages retrouvés, 145 sont détériorés et doivent être retirés. La bibliothèque décide ensuite de commander 280 nouveaux ouvrages. Combien d'ouvrages comptera le fonds après ces opérations, en considérant que les 3,2 % d'ouvrages introuvables sont arrondis à l'unité ?",
+      "answer": "8315",
+      "explanation": "On doit trouver combien d'ouvrages sont manquant pour les retirer du total : 3,2 % de 8 450 = 270 ouvrages (arrondi). Plus qu'à suivre les étapes : 8 450 − 270 − 145 + 280 = 8 315."
     },
     {
       "id": 5,
-      "question": "Lilas doit ranger 375 livres sur 15 étagères en répartissant équitablement les ouvrages.\nCombien de livres doit-elle placer sur chaque étagère ?",
-      "answer": "25",
-      "explanation": "Pour partager équitablement, ont divise le nombre de livres par le nombre d'étagères soit 375 / 15 = 25. Ici, le résultat est entier donc il n'y a pas de reste. S'il y avait eu un reste, on ne peut ranger équitablement que la partie entière du résultat, si nous avions eu 25.2, nous aurions pu ranger que 25 livres (on ne peut pas faire des morceaux de livres haha)"
+      "question": "Lilas doit traiter une livraison de 1 260 documents répartis dans 36 cartons. Elle consacre 4 minutes au contrôle de chaque carton, puis 2 minutes et 30 secondes au catalogage de chaque document. Elle travaille de 8 h 30 à 12 h 00 et prend une pause de 15 minutes. Combien de documents peut-elle traiter intégralement si le temps de contrôle des cartons est effectué avant le traitement des documents et s'elle travaille à un rythme constant ?",
+      "answer": "20",
+      "explanation": "On calcule le temps consacré au traitement : 210 min − 15 min de pause − 144 min de contrôle = 51 min. 51 ÷ 2,5 (2 minutes et 30 secondes par doc) = 20 documents entiers"
     },
     {
       "id": 4,
@@ -44,111 +44,111 @@
     },
     {
       "id": 7,
-      "question": "Une réserve contient 860 fournitures. Au cours du mois, 275 fournitures sont distribuées aux différents services, puis 120 nouvelles fournitures sont réceptionnées.\nCombien de fournitures reste-t-il en stock ?",
-      "answer": "705",
-      "explanation": "Le stock après distribution est de 860 - 275 = 585. Après la réception de nouvelles fournitures, on atteint un total de 585 + 120 = 705"
+      "question": "Une boulangerie (une grosse grosse) de Rouffiac-des-Corbières dispose de 4 800 fougasses par jour. Elle décide d'en jeter 12 % à cause d'une malfonction du four. Parmi les fougasses qui devaient être jetées, 15 % étaient toujours crues. Après réparation, 320 nouvelles fougasses sont intégrées au stock. Combien de fougasses sont disponibles à la vente dans cette journée après ces opérations si les fougasses crues sont conservées et recuites? (bouh les gros dégueulasses) Arrondir si nécessaire",
+      "answer": "4630",
+      "explanation": "4800 x 0.12 = 576 s'apprêtaient à être jetées. Parmi ces dernier, 15% sont crues soit 576 x 0.15 = 86 (86.4 arrondi). En suivant les étapes, on a alors aujourd'hui 4800 - 576 + 86 + 320 = 4630"
     },
     {
       "id": 8,
-      "question": "Une bibliothèque utilise en moyenne 18 rouleaux de papier par semaine. Elle souhaite disposer d'un stock suffisant pour 8 semaines.Elle possède déjà 53 rouleaux.\nCombien de rouleaux doit-elle commander ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Une équipe de quatre magasiniers doit ranger 2 160 ouvrages. Le premier agent range 18 ouvrages par heure, le deuxième 20, le troisième 15 et le quatrième 19. Ils travaillent chacun pendant 6 heures, mais le troisième agent est absent pendant 2 heures. Combien d'ouvrages restent à ranger à la fin de la journée ?",
+      "answer": "1716",
+      "explanation": "On calcul combien d'ouvrage chacun a rangé sur son temps de travail : 18 × 6 + 20 × 6 + 15 × 4 + 19 × 6 = 444. Il reste alors 2 160 − 444 = 1 716 ouvrages à ranger."
     },
     {
       "id": 9,
-      "question": "Une bibliothèque reçoit 540 livres à répartir entre trois sections. La section jeunesse reçoit 40 % des livres, la section adulte 35 % et la section documentaire reçoit le reste.\nCombien de livres reçoit la section documentaire ?",
-      "answer": "",
-      "explanation": ""
+      "question": "La bibliothèque de Meudon reçoit un budget de 18 750 €. Elle en consacre 40 % aux ouvrages adultes, 25 % aux ouvrages jeunesse et 15 % aux périodiques. Les frais de livraison représentent ensuite 4 % du montant total du budget et sont prélevés sur celui-ci. Combien d'euros restent disponibles pour les autres acquisitions après ces dépenses ? (ne pas mettre le symbole euro)",
+      "answer": "3000",
+      "explanation": "Les dépenses représentent 80 % du budget, soit 15 000 € (18.750 x 0.8). Livraison : 750 €. Reste : 18 750 − 15 000 − 750 = 3000."
     },
     {
       "id": 10,
-      "question": "Un carton mesure 40 cm de longueur, 30 cm de largeur et 25 cm de hauteur.\nQuel est son volume en litres ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Lors d'une vague de retours, 640 documents sont enregistrés. 18 % sont déjà réservés par d'autres lecteurs, 12 documents sont signalés détériorés (nuls les gens) et 25 % des documents restants doivent être remis en rayon dans la section jeunesse. Combien de documents sont destinés aux autres sections adultes ? On arrondira à l'unité si nécessaire.",
+      "answer": "385",
+      "explanation": "640 − 640 x 0.18 − 12 = 513 puis 25 % de 513 = 128. Il reste 385 documents pour les autres sections."
     },
     {
       "id": 11,
-      "question": "Une livraison comporte 32 cartons pesant chacun 12,5 kg.\nQuel est le poids total de la livraison en kilogrammes ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Un étage de bibliothèque possède 28 rayonnages de 6 rangées chacun. Chaque rangée peut accueillir 42 ouvrages. Lors d'un réaménagement, 15 % de la capacité totale est réservée à la circulation et à l'accessibilité. Combien d'ouvrages peuvent encore être stockés dans les rayonnages, en arrondissant à l'unité ?",
+      "answer": "5998",
+      "explanation": "L'étage a pour capacité 28 × 6 × 42 = 7 056 au total. Après déduction de 15 %, il reste 5 997.6, soit 5 998 arrondi"
     },
     {
       "id": 12,
-      "question": "Une bibliothèque dispose d'un budget annuel de 12 500 €. Elle dépense 3 850 € pour les livres, 2 475 € pour les périodiques et 1 925 € pour les fournitures.\nCombien lui reste-t-il de budget ? (Ne pas mettre le symbole €)",
-      "answer": "",
-      "explanation": ""
+      "question": "Une bibliothèque de Eu enregistre 1 840 prêts en janvier, 2 120 en février et 2 360 en mars. En avril, le nombre de prêts augmente de 12 % par rapport à mars. Combien de prêts ont été enregistrés sur les quatre mois ?",
+      "answer": "8963",
+      "explanation": "Au mois d'avril : 2360 x 1.12 (1 + 12%) = 2643.2 soit 2643 arrondi. En additionnant les 4 mois : 8963"
     },
     {
       "id": 13,
-      "question": "Le budget consacré aux acquisitions était de 8 000 € l'année dernière. Il augmente de 7,5 % cette année.\nQuel est le nouveau budget en euros ? (Ne pas mettre le symbole €)",
-      "answer": "",
-      "explanation": ""
+      "question": "Emilie traite 315 notices en 7 heures. Elle consacre 20 % de son temps aux vérifications et le reste à la saisie. En supposant une répartition proportionnelle du travail, combien de notices saisit-il en 4 heures de saisie ?",
+      "answer": "225",
+      "explanation": "80% de son temps de travail y est consacré soit 0.8 x 7 = 5.6h de saisie. 315/5.6 = 56.25 par heure soit 225 pour 4h"
     },
     {
       "id": 14,
-      "question": "Un équipement coûte initialement 245 €. Le fournisseur propose une réduction de 12 %.\nQuel est le prix après réduction, en euros ? (Ne pas mettre le symbole €)",
-      "answer": "",
-      "explanation": ""
+      "question": "Une collection de 6 400 documents est répartie entre trois secteurs : 45 % en littérature, 30 % en sciences humaines et le reste en sciences et techniques. Le secteur littérature perd 160 documents à la suite d'un tri et les sciences humaines gagnent 240 documents. Combien de documents compte désormais le secteur sciences et techniques si son effectif ne change pas ?",
+      "answer": "1600",
+      "explanation": "Le secteur sciences et techniques représente 25% de la collection. 6400 x 0.25 = 1600."
     },
     {
       "id": 15,
-      "question": "Une bibliothèque achète 25 ouvrages pour un montant total de 437,50 €.\nQuel est le prix moyen d'un ouvrage ? (Ne pas mettre le symbole €)",
-      "answer": "",
-      "explanation": ""
+      "question": "Une équipe doit effectuer un inventaire de 5 760 documents en 8 jours (coup dur). Les trois premiers jours, elle contrôle 620 documents par jour. Les deux jours suivants, elle contrôle 710 documents par jour. Combien de documents devra-t-elle contrôler quotidiennement pendant les trois derniers jours pour terminer dans les délais, à rythme constant ?",
+      "answer": "827",
+      "explanation": "On calcule les documents traités chaque jour par l'équipe : 620 x 3 + 710 x 2 = 3280. Les trois jours restants, l'équipe devra traiter 5760 - 3280 = 2480 documents soit  827 par jour (arrondi)."
     },
     {
       "id": 16,
-      "question": "Une commande de fournitures coûte 320 € hors taxes. Le taux de TVA applicable est de 20 %.\nQuel est le prix toutes taxes comprises ? (Ne pas mettre le symbole €)",
-      "answer": "",
-      "explanation": ""
+      "question": "Une bibliothèque achète 185 ouvrages à 24 € l'unité et 96 ouvrages à 18 € l'unité. Elle bénéficie d'une remise commerciale de 8 % sur le montant des ouvrages, puis paie 145 € de frais de livraison. Quel est le montant total de la facture après remise ?",
+      "answer": "5 819.56",
+      "explanation": "185 × 24 + 96 × 18 = 6 168 €. Remise de 8 % = 493,44 €. Puis ajout de 145 € de livraison"
     },
     {
       "id": 17,
-      "question": "Un magasinier commence sa journée à 8 h 15 et termine à 16 h 45. Il prend une pause déjeuner de 45 minutes non comprise dans son temps de travail.\nCombien d'heures travaille-t-il effectivement ? (Entrer la valeur sous forme décimale comme 3.7 au lieu de 3 heures et 42 minutes)",
-      "answer": "",
-      "explanation": ""
+      "question": "Une salle de lecture dispose de 84 places. Le matin, 5/7 des places sont occupées. L'après-midi, 2/3 des places sont occupées. En considérant que la fréquentation est mesurée séparément pour chaque période, combien de places occupées supplémentaires sont enregistrées le matin par rapport à l'après-midi ?",
+      "answer": "4",
+      "explanation": "Matin : 84 × 5/7 = 60. Après-midi : 84 × 2/3 = 56. Différence : 4"
     },
     {
       "id": 18,
-      "question": "Un agent range 84 livres en 1 heure et 12 minutes.\nCombien de livres range-t-il en moyenne par heure, au même rythme ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Un magasinier prépare 420 cafés pour un transfert (ça aurait pu être possible mais non, il s'agit en fait de documents). Il place 24 documents par carton. Les 3 premiers cartons sont réservés aux documents fragiles et ne peuvent contenir que 18 documents chacun. Combien de cartons faut-il au total pour transporter tous les documents ?",
+      "answer": "19",
+      "explanation": "3 cartons fragiles accueillent 54 documents. Il reste 366 documents, nécessitant 16 cartons standards. Total : 19."
     },
     {
       "id": 19,
-      "question": "La Bulac accueille 1 450 visiteurs en une semaine. Le samedi représente 18 % de la fréquentation hebdomadaire.\nCombien de visiteurs sont venus le samedi ?",
-      "answer": "",
-      "explanation": ""
+      "question": "La Bulac (avec un seul L cette fois) dispose de 12 500 documents. Lors d'un audit, 4 % sont signalés manquants. Parmi les documents présents, 6 % présentent une anomalie de cotation. Les documents présentant une anomalie sont conservés après correction. Combien de documents sont effectivement présents après l'audit ?",
+      "answer": "12000",
+      "explanation": "4 % de 12 500 = 500 documents manquants. 12 500 − 500 = 12 000"
     },
     {
       "id": 20,
       "question": "La bibliothèque de Rouffiac-des-Corbières enregistre les fréquentations suivantes sur cinq jours : 125, 148, 137, 160 et 180 visiteurs.\nQuelle est la fréquentation quotidienne moyenne ?",
-      "answer": "",
-      "explanation": ""
+      "answer": "150",
+      "explanation": "(125 + 148 + 137 + 160 + 180) / 5 = 150 (formule: somme de chaque élément divisé par le nombre d'éléments)"
     },
     {
       "id": 21,
-      "question": "Quatre agents doivent traiter 720 documents en une journée. Ils travaillent à la même cadence et se répartissent équitablement le travail.\nCombien de documents chaque agent doit-il traiter ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Une bibliothèque organise une opération de rangement. Le premier jour, 3 agents rangent chacun 145 ouvrages. Le deuxième jour, 4 agents rangent chacun 125 ouvrages. Le troisième jour, les agents rangent ensemble 385 ouvrages. Le volume initial à traiter était de 1 500 ouvrages. Combien d'ouvrages restent à ranger ?",
+      "answer": "180",
+      "explanation": "Premier jour : 435. Deuxième jour : 500. Troisième jour : 385 (car ensemble). Total traité : 1 320 il reste 180"
     },
     {
       "id": 22,
       "question": "Une salle de bibliothèque mesure 12 mètres de longueur et 8,5 mètres de largeur.\nQuelle est sa superficie en mètres carrés ? (Ne pas mettre l'unité)",
-      "answer": "",
-      "explanation": ""
+      "answer": "102",
+      "explanation": "longueur x largeur = 12 x 8.5 = 102"
     },
     {
       "id": 23,
-      "question": "Bon anniv mais sorry t'en as un quand même c'est cadeau. Un rayonnage mesure 90 cm de largeur. Une salle dispose de 13,5 mètres de longueur disponible pour installer ces rayonnages côte à côte. \nCombien de rayonnages peut-on installer au maximum ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Bon anniv mais sorry t'en as un quand même c'est cadeau. Emilie reçoit 2 400 ouvrages à Noël (t'as pour projet de concurrencer la BNF ou quoi ?). Les 3/8 appartiennent au secteur adulte et 35 % au secteur jeunesse. Le reste appartient au secteur historique. Parmi les ouvrages historiques, 20 % nécessitent une conservation particulière. Combien d'ouvrages historiques ne nécessitent pas ce traitement ?",
+      "answer": "528",
+      "explanation": "Adulte : 2400 x 3/8 = 900. Jeunesse : 2400 x 0.35 = 840. Historique : 2400 - 900 - 840 = 660. 80 % de 660 = 528."
     },
     {
       "id": 24,
-      "question": "Un magasinier doit transporter 1,8 tonne de documents. Son chariot peut supporter une charge maximale de 150 kg.\nCombien de voyages minimum devra-t-il effectuer pour transporter tous les documents ?",
-      "answer": "",
-      "explanation": ""
+      "question": "Un agent travaille 7 h 45 par jour pendant 5 jours. Il consacre 30 % de son temps hebdomadaire à l'accueil du public, 25 % au rangement et 15 % à l'équipement des documents. Combien de minutes lui restent pour les autres tâches ? (pistache) Mettre le résultat sous forme en minutes uniquement (par exemple 2.7 minutes)",
+      "answer": "697.5",
+      "explanation": "7 h 45 × 5 = 2 325 minutes. Les autres tâches représentent 30 % : 2 325 × 30 % = 697,5 minutes"
     }
   ]
 }
