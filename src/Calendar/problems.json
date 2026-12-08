@@ -51,8 +51,8 @@
     {
       "id": 8,
       "question": "Une équipe de quatre magasiniers doit ranger 2 160 ouvrages. Le premier agent range 18 ouvrages par heure, le deuxième 20, le troisième 15 et le quatrième 19. Ils travaillent chacun pendant 6 heures, mais le troisième agent est absent pendant 2 heures. Combien d'ouvrages restent à ranger à la fin de la journée ?",
-      "answer": "1716",
-      "explanation": "On calcul combien d'ouvrage chacun a rangé sur son temps de travail : 18 × 6 + 20 × 6 + 15 × 4 + 19 × 6 = 444. Il reste alors 2 160 − 444 = 1 716 ouvrages à ranger."
+      "answer": "1758",
+      "explanation": "On calcul combien d'ouvrage chacun a rangé sur son temps de travail : 18 × 6 + 20 × 6 + 15 × 4 + 19 × 6 = 402. Il reste alors 2 160 − 402 = 1 758 ouvrages à ranger."
     },
     {
       "id": 9,

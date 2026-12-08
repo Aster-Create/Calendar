@@ -11,7 +11,7 @@ function PageTitle() {
             <img className={'leftTitleImg'}  src={flower} alt={'Christmas Flower'}></img>
             <div className={'PageTitleText'}>
                 <h2>{date}</h2>
-                <h2> Bienvenue dans ton calendrier de l'Avant préféré !</h2>
+                <h2> Bienvenue dans ton calendrier de l'Avent préféré !</h2>
             </div>
             <img className={'rightTitleImg'}  src={flower} alt={'Christmas Flower'}></img>
         </div>
